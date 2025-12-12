@@ -5,5 +5,7 @@ metadata:
   namespace: techcommerce
 data:
   PRODUCT_API_URL: "http://product-api.techcommerce.svc.cluster.local:5000"
-  ORDER_API_URL:   "http://order-api.techcommerce.svc.cluster.local:4000"
+  ORDER_API_URL: "http://order-api.techcommerce.svc.cluster.local:4000"
   LOG_LEVEL: "info"
+  LOG_FORMAT: "json"
+

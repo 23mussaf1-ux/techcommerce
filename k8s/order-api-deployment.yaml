@@ -1,0 +1,25 @@
+        env:
+          - name: PRODUCT_API_URL
+            valueFrom:
+              configMapKeyRef:
+                name: app-config
+                key: PRODUCT_API_URL
+
+          - name: ORDER_API_URL
+            valueFrom:
+              configMapKeyRef:
+                name: app-config
+                key: ORDER_API_URL
+
+          - name: LOG_LEVEL
+            valueFrom:
+              configMapKeyRef:
+                name: app-config
+                key: LOG_LEVEL
+
+          - name: LOG_FORMAT
+            valueFrom:
+              configMapKeyRef:
+                name: app-config
+                key: LOG_FORMAT
+
